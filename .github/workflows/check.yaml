@@ -29,7 +29,7 @@ env:
   # The meridian whose rules the plugin is held to: the rules are compiled
   # into it. Move it deliberately, as the SDK's pin is moved, since a newer
   # one may hold a rule this plugin does not keep yet. `make check` reads it
-  # from here. 0.1.61 knows SDK 0.37's shape. Locally `make check MERIDIAN_BIN=...` tries a build
+  # from here. 0.1.65 knows SDK 0.38's shape. Locally `make check MERIDIAN_BIN=...` tries a build
   # of another.
   MERIDIAN_VERSION: 0.1.65
 
