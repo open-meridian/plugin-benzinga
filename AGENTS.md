@@ -1,7 +1,7 @@
 # benzinga
 
 Benzinga's dividends calendar as an Open Meridian data plugin, in Python on
-the open-meridian SDK (0.37.1). It runs beside a sidecar in a Meridian
+the open-meridian SDK (0.38.0). It runs beside a sidecar in a Meridian
 deployment and records each cash dividend a company announces into the
 deployment's lake as a `CorporateActionAnnounced` row, against the
 instrument the deployment holds for its ticker on its exchange. What it may
@@ -484,7 +484,7 @@ no bus call.
 - **Tick with `pages.live`.** It serves the view's snapshot and its event
   stream to the kit's `<om-live>`, the changes conflated to one per row
   every 250 ms. The page never polls.
-- **Book records too.** `OrderUpdated`, `PositionChanged` and the other
+- **Book records too.** `OrderChanged`, `PositionChanged` and the other
   records your roles hear keep a view by entity. A page reads the view, not
   `list_orders` on every request.
 - **Figures worked out from views: `pages.live_values`.** Where a page
